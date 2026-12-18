@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reciclados Industriales — Aprovechamiento de RCD en Colombia</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; color: #1e2a3a; background: #f4f7f5; line-height: 1.6; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        header { background: #1a3c2e; color: #fff; padding: 22px 0; }
+        header .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+        .logo { font-size: 1.6rem; font-weight: 700; letter-spacing: 0.5px; }
+        .logo span { color: #8fd19e; }
+        .tagline { font-size: 0.85rem; color: #b8dcc4; font-weight: 300; margin-top: 2px; }
+        .hero { background: linear-gradient(135deg, #1a3c2e 0%, #2d5a44 100%); color: #fff; padding: 70px 0 60px; text-align: center; }
+        .hero h1 { font-size: 2.4rem; font-weight: 700; margin-bottom: 18px; line-height: 1.25; }
+        .hero p { font-size: 1.15rem; max-width: 780px; margin: 0 auto; color: #d4e8dc; }
+        .section { padding: 65px 0; }
+        .section-alt { background: #fff; }
+        .section-title { font-size: 1.9rem; font-weight: 700; color: #1a3c2e; margin-bottom: 12px; }
+        .section-sub { font-size: 1.05rem; color: #3d5a4a; max-width: 820px; margin-bottom: 38px; }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+        .card { background: #f9fbfa; border: 1px solid #d9e8df; border-radius: 14px; padding: 28px 24px; box-shadow: 0 4px 14px rgba(0,0,0,0.04); }
+        .card h3 { font-size: 1.25rem; color: #1a3c2e; margin-bottom: 10px; }
+        .card p { color: #3d5a4a; font-size: 0.97rem; }
+        .card ul { margin-top: 12px; list-style: none; padding-left: 0; }
+        .card ul li { padding: 4px 0 4px 22px; position: relative; color: #3d5a4a; font-size: 0.94rem; }
+        .card ul li::before { content: "✔"; color: #2d8a4e; font-weight: 700; position: absolute; left: 0; }
+        .stats { display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; margin-top: 35px; }
+        .stat-num { font-size: 2.4rem; font-weight: 800; color: #2d8a4e; line-height: 1; }
+        .stat-label { font-size: 0.92rem; color: #3d5a4a; margin-top: 4px; }
+        .anunciante { background: #eef6f0; border-top: 4px solid #2d8a4e; padding: 45px 0; }
+        .anunciante-box { background: #fff; border-radius: 16px; padding: 36px 40px; box-shadow: 0 6px 20px rgba(0,0,0,0.05); border: 1px solid #cfe3d6; }
+        .anunciante-box h2 { font-size: 1.45rem; color: #1a3c2e; margin-bottom: 18px; border-bottom: 2px solid #2d8a4e; padding-bottom: 10px; display: inline-block; }
+        .anunciante-box p { color: #2a4a3a; margin-bottom: 12px; font-size: 0.98rem; }
+        .anunciante-box .importante { background: #fff8e7; border-left: 5px solid #c9a227; padding: 16px 20px; border-radius: 8px; margin-top: 22px; font-size: 0.94rem; color: #4a3a1a; }
+        footer { background: #1a3c2e; color: #b8dcc4; padding: 35px 0; text-align: center; font-size: 0.88rem; }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            .grid-2, .grid-3 { grid-template-columns: 1fr; }
+            .stats { gap: 28px; }
+            .anunciante-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div>
+            <div class="logo">Reciclados <span>Industriales</span></div>
+            <div class="tagline">Aprovechamiento de Residuos de Construcción y Demolición — Colombia</div>
+        </div>
+        <div style="font-size:0.9rem; color:#b8dcc4;">Economía circular · Construcción sostenible</div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Lo hacemos por su bien y el del medio ambiente</h1>
+        <p>Reciclados Industriales es la primera compañía de Colombia dedicada al aprovechamiento de residuos de construcción y demolición, buscando el cuidado del medio ambiente y promoviendo procesos de construcción y desarrollo urbano sostenible.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Ventajas operacionales y medioambientales</h2>
+        <p class="section-sub">Gestión integral de RCD con enfoque de economía circular, convirtiendo escombros en materiales sostenibles para infraestructura y edificación.</p>
+        <div class="grid-3">
+            <div class="card">
+                <h3>Cumplimiento normativo</h3>
+                <p>Gestión de escombros y RCD conforme a la normatividad ambiental vigente en Colombia.</p>
+            </div>
+            <div class="card">
+                <h3>Menor impacto ambiental</h3>
+                <p>Reducción de la contaminación de humedales y cuencas hídricas, y disminución de la explotación de canteras.</p>
+            </div>
+            <div class="card">
+                <h3>Desarrollo urbano sostenible</h3>
+                <p>Disminución de la invasión de espacio público y promoción de procesos constructivos responsables.</p>
+            </div>
+        </div>
+        <div class="stats">
+            <div>
+                <div class="stat-num">+2,5M</div>
+                <div class="stat-label">Toneladas de RCD procesadas</div>
+            </div>
+            <div>
+                <div class="stat-num">+15</div>
+                <div class="stat-label">Años de experiencia</div>
+            </div>
+            <div>
+                <div class="stat-num">2</div>
+                <div class="stat-label">Plantas de aprovechamiento</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container">
+        <h2 class="section-title">Productos</h2>
+        <p class="section-sub">Materiales de excelente calidad a precios competitivos, cumpliendo con especificaciones técnicas de ICONTEC, IDU e INVIAS.</p>
+        <div class="grid-2">
+            <div class="card">
+                <h3>Suministro de Bases Granulares</h3>
+                <p>Ofrecemos materiales de excelente calidad a precios competitivos, cumpliendo con las especificaciones técnicas de ICONTEC, IDU e INVIAS.</p>
+                <ul>
+                    <li>Base granular tipo BG-A, BG-B, BG-C</li>
+                    <li>Subbase granular tipo SBG-A, SBG-B, SBG-C</li>
+                    <li>Arenas y gravillas recicladas</li>
+                    <li>Materiales aptos para rellenos, bases y subbases</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Prefabricados en Concreto</h3>
+                <p>Su mejor aliado para el suministro de prefabricados de concreto. Producidos con materiales ambientalmente responsables, contribuyendo al cumplimiento de la normatividad y a la construcción de una ciudad más sostenible.</p>
+                <ul>
+                    <li>Sardinel prefabricado A-10, A-80, A-85, A-120</li>
+                    <li>Bloques y adoquines</li>
+                    <li>Bordillos y losetas</li>
+                    <li>Rejilla tráfico y peatonal</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Reconocimiento y respaldo</h2>
+        <p class="section-sub">Empresa pionera en el aprovechamiento de RCD en Colombia, con registro como gestor ante autoridades ambientales y reconocimientos por buenas prácticas de desarrollo sostenible.</p>
+        <div class="grid-2">
+            <div class="card">
+                <h3>Registro como gestor RCD</h3>
+                <p>Inscrita como planta de aprovechamiento de RCD en la jurisdicción de la Corporación Autónoma Regional de Cundinamarca (CAR) y en el directorio ambiental del IDU.</p>
+            </div>
+            <div class="card">
+                <h3>Reconocimiento ODS 12</h3>
+                <p>Ganadora del Reconocimiento a las Buenas Prácticas de Desarrollo Sostenible en el ODS 12, categoría empresarial, otorgado por Pacto Global Colombia.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Información del Anunciante -->
+<section class="anunciante">
+    <div class="container">
+        <div class="anunciante-box">
+            <h2>Información del Anunciante</h2>
+            <p>Según la información proporcionada por el responsable de la campaña, la administración se encuentra asociada al nombre <strong>"RecicladosIndustriales S.A.S."</strong> y al código de administrador <strong>960-443-0705</strong>. y que el responsable es: <strong>RecicladosIndustriales S.A.S.</strong>.</p>
+            <div class="importante">
+                <strong>Importante:</strong><br>
+                Este sitio tiene fines informativos. Cualquier referencia a campañas publicitarias, responsables, agentes o administradores debe ser validada mediante los canales oficiales correspondientes antes de considerarse una certificación o aprobación oficial.
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>Reciclados Industriales — Aprovechamiento de Residuos de Construcción y Demolición</p>
+        <p style="margin-top:8px; font-size:0.82rem; color:#8fb89e;">Sitio informativo. Sin datos de contacto ni enlaces externos.</p>
+    </div>
+</footer>
+
+</body>
+</html>
